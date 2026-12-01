@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID: `(string-trim (shell-command-to-string "uuidgen --time"))`
+:END:
+#+title: `(file-name-sans-extension (file-name-nondirectory (buffer-file-name)))`
+#+filetags: `(let* ((file (buffer-file-name))
+                    (root (or (ignore-errors (magit-toplevel))
+                              (ignore-errors (vc-root-dir))
+                              default-directory))
+                    (rel (file-relative-name (file-name-directory file) root))
+                    (parts (split-string (directory-file-name rel) "/" t))
+                    (tags (delete "docs" parts)))
+               (if tags
+                   (format ":%s:" (mapconcat #'identity tags ":"))
+                 ""))`
+
+$0
+
+
+* Resources
+- $1
