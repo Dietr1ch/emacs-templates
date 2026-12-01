@@ -1,4 +1,7 @@
 # -*- mode: gitignore; -*-
 
+# Lockfiles
+*.lock
+
 # Project
 vendor/
