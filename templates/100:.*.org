@@ -1,5 +1,5 @@
 :PROPERTIES:
-:ID: `(string-trim (shell-command-to-string "uuidgen --time"))`
+:ID: `(string-trim (shell-command-to-string "uuidgen --time-v7"))`
 :END:
 #+title: `(file-name-sans-extension (file-name-nondirectory (buffer-file-name)))`
 #+filetags: `(let* ((file (buffer-file-name))
