@@ -1,0 +1,31 @@
+# Resources
+# - https://just.systems/man/en/
+
+# Meta
+# ====
+
+# Show available recipes
+default: help
+
+# List available recipes
+help:
+	just --list
+
+
+# Recipes
+# =======
+
+lint:
+	# TODO: Write lint recipe
+
+fix:
+	# TODO: Write fix recipe
+
+build:
+	# TODO: Write build recipe
+
+test:
+	# TODO: Write test recipe
+
+clean:
+	# TODO: Write clean recipe
