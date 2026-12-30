@@ -6,11 +6,10 @@
   testers,
 }:
 
-rustPlatform.buildRustPackage rec {
+rustPlatform.buildRustPackage (finalAttrs: {
   pname = "$0";
   version = "$1";
 
-  strictDeps = true;
   __structuredAttrs = true;
 
   src = fetchCrate {
@@ -43,4 +42,4 @@ rustPlatform.buildRustPackage rec {
     maintainers = with lib.maintainers; [ Dietr1ch ];
     mainProgram = "$0";
   };
-}
+})
